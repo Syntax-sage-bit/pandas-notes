@@ -1,0 +1,12 @@
+| ID | Name     | Age | City       | Salary | Department |
+| -- | -------- | --- | ---------- | ------ | ---------- |
+| 1  | Divyansh | 16  | Kanpur     | 25000  | IT         |
+| 2  | Rahul    | 22  | Lucknow    | 32000  | HR         |
+| 3  | Aman     | 25  | Delhi      | 45000  | Finance    |
+| 4  | Priya    | 21  | Mumbai     | 38000  | Marketing  |
+| 5  | Neha     | 24  | Pune       | 42000  | IT         |
+| 6  | Arjun    | 27  | Jaipur     | 50000  | Sales      |
+| 7  | Simran   | 23  | Chandigarh | 41000  | HR         |
+| 8  | Karan    | 26  | Noida      | 47000  | IT         |
+| 9  | Riya     | 20  | Bhopal     | 30000  | Marketing  |
+| 10 | Mohit    | 28  | Indore     | 55000  | Finance    |
